@@ -80,7 +80,6 @@ function About() {
         </div>
       </section>
 
-
       <div className="mission-title text-center text-success fw-bold display-6 my-5">
         Our Mission
       </div>
@@ -165,90 +164,7 @@ function About() {
           </h3>
           <div className="row g-4 justify-content-center">
             {/* Team 2 */}
-            <div className="col-12 col-md-4">
-              <div className={`card text-center h-100 shadow ${cardBg}`}>
-                <img
-                  src="https://i.postimg.cc/qMrmPdws/IMAGE-2025-05-06-10-23-30.jpg"
-                  alt="Amanuel Teshome"
-                  className="card-img-top rounded-circle mx-auto mt-4"
-                  style={{ width: 100, height: 100, objectFit: "cover" }}
-                />
-                <div className="card-body">
-                  <h4 className="card-title">Amanuel Teshome</h4>
-                  <p className="card-text">Co-founder & Business Strategist</p>
-                  <div>
-                    <a
-                      href="https://www.linkedin.com/in/amanuelteshome"
-                      className="btn btn-outline-success btn-sm me-2"
-                    >
-                      LinkedIn
-                    </a>
-                    <a
-                      href="https://x.com/amanu_ell?t=_RQYVmMz5UlWJ5DX1Twk9g&s=35"
-                      className="btn btn-outline-success btn-sm"
-                    >
-                      Twitter
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div className="col-12 col-md-4">
-              <div className={`card text-center h-100 shadow ${cardBg}`}>
-                <img
-                  src="https://i.postimg.cc/QdxfMkRV/IMAGE-2025-05-06-10-23-52.jpg"
-                  alt="Helina Damte"
-                  className="card-img-top rounded-circle mx-auto mt-4"
-                  style={{ width: 100, height: 100, objectFit: "cover" }}
-                />
-                <div className="card-body">
-                  <h4 className="card-title">Helina Damte</h4>
-                  <p className="card-text">Blockchain Advisor</p>
-                  <div>
-                    <a
-                      href="https://www.linkedin.com/in/hilina-damte-532751158?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-                      className="btn btn-outline-success btn-sm me-2"
-                    >
-                      LinkedIn
-                    </a>
-                    <a
-                      href="#twitter"
-                      className="btn btn-outline-success btn-sm"
-                    >
-                      Twitter
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div className="col-12 col-md-4">
-              <div className={`card text-center h-100 shadow ${cardBg}`}>
-                <img
-                  src="https://i.postimg.cc/bNGFpJPt/beza.jpg"
-                  alt="Bezawit Semu"
-                  className="card-img-top rounded-circle mx-auto mt-4"
-                  style={{ width: 100, height: 100, objectFit: "cover" }}
-                />
-                <div className="card-body">
-                  <h4 className="card-title">Bezawit Semu</h4>
-                  <p className="card-text">Co-founder & Project Manager</p>
-                  <div>
-                    <a
-                      href="https://www.linkedin.com/in/bezawit-semu-203a17232?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-                      className="btn btn-outline-success btn-sm me-2"
-                    >
-                      LinkedIn
-                    </a>
-                    <a
-                      href="#twitter"
-                      className="btn btn-outline-success btn-sm"
-                    >
-                      Twitter
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
+
             {/* Team 1 */}
             <div className="col-12 col-md-4">
               <div className={`card text-center h-100 shadow ${cardBg}`}>
@@ -290,10 +206,10 @@ function About() {
                 />
                 <div className="card-body">
                   <h4 className="card-title">Tsion Shimelis</h4>
-                  <p className="card-text">Backend Developer</p>
+                  <p className="card-text">Full Stack Developer</p>
                   <div>
                     <a
-                      href="https://www.linkedin.com/in/tsion-shimelis-389387264?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BNRXXutExRiC7eHrMob2%2B4Q%3D%3D"
+                      href="https://www.linkedin.com/in/tsion-shimelis-44729a397/"
                       className="btn btn-outline-success btn-sm me-2"
                     >
                       LinkedIn
