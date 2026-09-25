@@ -20,7 +20,7 @@ Swift Mobility is a comprehensive platform designed to make urban transportation
 - **Seamless Scooter Rental:** Locate, unlock, and ride e-scooters with ease.
 - **Blockchain Rewards:** Earn $SWIFT tokens for every ride, powered by Solana smart contracts.
 - **Token Transfers:** Instantly send and receive tokens with friends or redeem for ride packages and cash.
-- **Secure Payments:** Integrated with Stripe for fast and secure fiat transactions.
+- **Secure Payments:** Integrated with Chapa for fast and secure fiat transactions.
 - **Admin Dashboard:** Efficiently manage scooters, users, and rewards.
 - **Mobile-Ready:** Fully responsive design with PWA support for on-the-go access.
 
@@ -47,8 +47,8 @@ Swift Mobility is a comprehensive platform designed to make urban transportation
 
 ## Technology Stack
 
-- **Frontend:** React, Bootstrap, Solana Wallet Adapter, Stripe
-- **Backend:** Node.js, Express, MongoDB, Stripe, Solana Web3.js
+- **Frontend:** React, Bootstrap, Solana Wallet Adapter, Chapa
+- **Backend:** Node.js, Express, MongoDB, Chapa, Solana Web3.js
 - **Smart Contracts:** Solana, Anchor Framework (Rust)
 - **DevOps:** Vite, Jest, Mocha/Chai (for smart contract testing)
 
@@ -57,7 +57,7 @@ Swift Mobility is a comprehensive platform designed to make urban transportation
 ## Repository Structure
 
 - `/front-end` — React application for users and administrators
-- `/Backend` — Node.js/Express API, MongoDB, Stripe, Solana integration
+- `/Backend` — Node.js/Express API, MongoDB, Chapa, Solana integration
 - `/swift_rewards` — Solana Anchor smart contract for rewards and token transfers
 
 ---
